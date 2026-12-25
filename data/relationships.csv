@@ -1,0 +1,52 @@
+id,source,target,relation,status,sources,description
+R001,sigint,comint,includes,Documented,S01;S12,Communications intelligence is a signals-intelligence discipline.
+R002,sigint,elint,includes,Documented,S01;S11;S12,Electronic intelligence is a signals-intelligence discipline.
+R003,sigint,fisint,includes,Documented,S12,Instrumentation signals form another discipline.
+R004,nsa,sigint,mission,Documented,S01,Agency describes this foreign-intelligence mission.
+R005,cia,sigint,all-source context,Conceptual,S02;S01,All-source analysis can use intelligence products; no particular data feed is established.
+R006,nro,satellites,operates space systems,Documented,S03,Official mission description.
+R007,nro,jumpseat,declassified history,Documented,S04,NRO publicly disclosed the historical JUMPSEAT program.
+R008,jumpseat,sigint,historical collection,Documented,S04,Declassified program example.
+R009,satellites,sigint,collection domain,Documented,S03;S04,Historical and official program context demonstrates space-based signals collection.
+R010,directrf,sigint,possible receiver architecture,Conceptual,S08;S33,Vendor advertises relevant signal analysis applications; not a spacecraft integration.
+R011,ew,elint,electronic support context,Documented,S11,Electronic support can include ELINT activities.
+R012,dew,hel,technology class,Documented,S05,Government overview distinguishes laser technology.
+R013,dew,hpm,technology class,Documented,S05,Government overview distinguishes microwave technology.
+R014,dod,dew,research and acquisition,Documented,S06,GAO describes defense development programs.
+R015,gao,dew,oversight report,Documented,S05;S06,GAO studied applicability and transition barriers.
+R016,nsa,xks,historical reporting attribution,Historical,S07,2013 public reporting historically attributes XKEYSCORE to NSA.
+R017,xks,sigint,historical analysis context,Historical,S07;S01,Historically described internet intelligence processing; not proof of satellite input.
+R018,annapolis,blackthroat,announced product,Vendor-reported,S08;S34,"Manufacturer announcement December 7 and sponsored report December 17, 2026."
+R019,blackthroat,directrf,uses architecture,Vendor-reported,S08;S33,Manufacturer reports direct RF conversion architecture.
+R020,blackthroat,sigint,advertised application,Vendor-reported,S08;S33;S34,"Advertised intelligence applications; manufacturer identifies a tactical unmanned-aircraft payload, not an orbital deployment."
+R021,rtx,phaser,public product,Vendor-reported,S10,Company's public description.
+R022,phaser,hpm,technology class,Vendor-reported,S10,Public counter-drone product.
+R023,epirus,leonidas,public product,Vendor-reported,S14,Vendor platform description.
+R024,leonidas,hpm,technology class,Vendor-reported,S14,Company describes counter-UAS system.
+R025,lockheed,hel,public capability,Vendor-reported,S09,Public laser program marketing.
+R026,northrop,hbtss,public program,Vendor-reported,S13,Vendor space sensor program description.
+R027,hbtss,satellites,space sensor example,Vendor-reported,S13,"Missile tracking, not evidence of RF interception."
+R028,l3,ew,public capability,Vendor-reported,S11,Vendor EW overview and examples.
+R029,bae,sigint,public expertise,Vendor-reported,S12,Vendor public SIGINT explainer.
+R030,boeing,wgs,production award announcement,Vendor-reported,S17,Boeing announced WGS-12 award.
+R031,wgs,satcom,communications mission,Vendor-reported,S17,Communications satellite program.
+R032,ga,hel,public capability,Vendor-reported,S18,Vendor laser system descriptions.
+R033,ga,boeing,announced laser cooperation,Vendor-reported,S19,"2020 partnership announcement, separate from space collection."
+R034,leidos,dew,engineering services,Vendor-reported,S20,Vendor integration program description.
+R035,hawkeye,satellites,commercial RF sensing,Vendor-reported,S15,Company public constellation description.
+R036,nga,hawkeye,RF data contract,Documented,S16,Government described RF Emitter Data award.
+R037,hawkeye,sigint,advertised RF intelligence,Vendor-reported,S15,Vendor describes RF intelligence service.
+R038,gd,sigint,public capability,Vendor-reported,S21,Vendor SIGINT offerings.
+R039,epirus,gdl,announced collaboration,Vendor-reported,S32,Vendor-announced counter-UAS project.
+R040,epirus,kodiak,announced collaboration,Vendor-reported,S32,Vendor-announced counter-UAS project.
+R041,booz,sigint,public services,Vendor-reported,S22,Vendor describes intelligence modernization support.
+R042,aero,satellites,research and assurance,Vendor-reported,S23,FFRDC space engineering and assessment.
+R043,lockheed,neo,product lifecycle graph,Vendor-reported,S24,Vendor case study: product 360 data integration.
+R044,army,neo,equipment maintenance graph,Vendor-reported,S25,Vendor case study: logistics.
+R045,nasa,neo,mission knowledge graph,Vendor-reported,S26,Vendor describes knowledge management.
+R046,neo,graphaware,acquisition agreement announcement,Vendor-reported,S27,Vendor announced acquisition agreement; not proof of agency deployment.
+R047,icij,neo,document analytics graph,Vendor-reported,S31,Vendor customer story on investigative journalism.
+R048,neo,graph,graph database,Documented,S30,Technical documentation describes property graph operations.
+R049,odni,nsa,transparency context,Documented,S28,Aggregate report references agency queries; not an individual data feed.
+R050,odni,cia,transparency context,Documented,S28,Aggregate report references agency queries.
+R051,odni,dew,assessment context only,Conceptual,S29,"Historical health incident assessment discusses possible mechanisms, not an attribution or deployment."

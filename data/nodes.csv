@@ -1,0 +1,48 @@
+id,label,kind,summary,sources,limits
+sigint,SIGINT,Technology,Collection and analysis of foreign electronic signals; COMINT and ELINT are major subcategories.,S01;S12,Collection is not the same as emitting energy.
+comint,COMINT,Technology,Intelligence derived from communications signals.,S01;S12,Does not mean universal access to every message.
+elint,ELINT,Technology,"Intelligence derived from non-communications electronic emissions, such as radar.",S01;S11;S12,Not a health or individuals-tracking diagnosis.
+fisint,FISINT,Technology,Foreign instrumentation signals intelligence concerns instrumentation-related signals.,S12,Distinct from COMINT and ELINT.
+directrf,Direct RF,Technology,RF conversion architecture for capturing or generating waveforms with fewer analog translation stages.,S08;S33,"A receiver/transceiver architecture, not a directed-energy weapon."
+satellites,Space collection,Technology,Space-based sensors and associated ground infrastructure can collect signals or imagery depending on mission.,S03;S04;S15,"Orbit, access, sensor type and mission all matter."
+satcom,Military SATCOM,Technology,Satellite communications relay for authorized users; WGS is a public example.,S17,Communications relay is not automatically interception.
+ew,Electronic warfare,Technology,"Electromagnetic spectrum operations including support, protection and attack.",S11,Not synonymous with SIGINT or directed energy.
+dew,Directed energy,Technology,An active electromagnetic energy category that includes lasers and high-power microwave systems.,S05;S06,"Demonstration does not establish operational deployment, let alone an orbital system."
+hel,High-energy laser,Technology,Directed-energy class using concentrated optical energy.,S05;S09,A weapon's public existence does not identify a particular incident.
+hpm,High-power microwave,Technology,Directed-energy class using high-power electromagnetic energy.,S05;S10,Public examples are described for defense missions such as counter-UAS.
+graph,Knowledge graph,Technology,Structured nodes and evidence-labeled relationships; suitable for engineering and public-source research.,S24;S26;S30,A relationship is not proof of a hidden operational connection.
+nsa,NSA,Agency,U.S. signals-intelligence and cybersecurity agency; official SIGINT mission concerns foreign intelligence.,S01;S28,Public mission does not establish individual surveillance.
+cia,CIA,Agency,Foreign intelligence collection and all-source assessment for national security decisions.,S02;S28,Not the publicly attributed developer of XKEYSCORE.
+nro,NRO,Agency,"Acquires, launches and operates national reconnaissance space and ground systems.",S03;S04,Public information does not establish a combined DEW/SIGINT spacecraft.
+nga,NGA,Agency,Geospatial intelligence organization; published a commercial RF emitter data purchase.,S16,A contract is scoped to its stated services.
+dod,DoD,Agency,Defense department supporting military research and acquisition.,S06,An R&D portfolio is not a deployment inventory.
+odni,ODNI,Agency,Publishes intelligence community assessments and aggregate transparency information.,S28;S29,Reports are limited to their stated scope and dates.
+gao,GAO,Oversight,Independent government audit and evaluation organization; published DEW assessments.,S05;S06,Not a weapon operator.
+xks,XKEYSCORE,Program,"Historically reported NSA internet intelligence processing and search system, publicly discussed in 2013 reporting.",S07,"Current architecture, access, connectors and database engine not established here."
+jumpseat,JUMPSEAT,Program,Historical signals-collection satellite program publicly declassified by NRO in 2026.,S04,"Cold War example, not a current constellation map."
+blackthroat,BLACKTHROAT,Product,Modular Direct RF product announced in December 2026 for intelligence and EW applications.,S08;S33;S34,Marketing launch is not evidence of launch into space.
+phaser,Phaser,Product,Raytheon public high-power microwave counter-drone system.,S10,Not evidence of an orbital system.
+leonidas,Leonidas,Product,Epirus public HPM counter-UAS product family.,S14;S32,No documented link to XKEYSCORE.
+wgs,WGS-12,Program,Boeing military communications satellite production contract.,S17,"SATCOM mission, not SIGINT or DEW."
+hbtss,HBTSS,Program,Northrop Grumman space sensor program for missile tracking.,S13,Optical/infrared missile tracking is distinct from SIGINT.
+lockheed,Lockheed Martin Space,Contractor,Public aerospace and defense capabilities; Neo4j describes its product lifecycle data integration.,S09;S24,"Neo4j case concerns engineering data, not XKEYSCORE or weapons control."
+northrop,Northrop Grumman,Contractor,Public space sensor program example: HBTSS.,S13,This source does not establish possession of combined SIGINT/DEW.
+rtx,RTX / Raytheon,Contractor,Public Phaser HPM counter-drone system.,S10,No evidence of combined orbital system.
+l3,L3Harris,Contractor,Public electronic warfare and electronic support measures technologies.,S11,A capability listing is not a customer-specific integration.
+bae,BAE Systems,Contractor,Public SIGINT and aerospace/defense expertise.,S12,No verified Neo4j or XKEYSCORE relationship in reviewed sources.
+boeing,Boeing,Contractor,Public WGS-12 communications contract and 2020 laser cooperation announcement.,S17;S19,Separate programs and timelines.
+ga,General Atomics,Contractor,Public solid-state laser systems and Boeing collaboration announcement.,S18;S19,Announcement does not establish operational fielding.
+leidos,Leidos,Contractor,Public directed-energy engineering and integration services.,S20,No verified XKEYSCORE integration in reviewed sources.
+epirus,Epirus,Contractor,Public Leonidas counter-UAS HPM platform.,S14;S32,Ground-based defense products are not proof of civilian exposure.
+annapolis,Annapolis Micro Systems,Contractor,Embedded Direct RF hardware supplier; BLACKTHROAT announcement.,S08;S33;S34,Product disclosure and announcement scope matter; no launch into orbit is established.
+hawkeye,HawkEye 360,Contractor,Commercial RF satellite data supplier with an NGA award announcement.,S15;S16,No verified directed-energy or XKEYSCORE linkage.
+gd,General Dynamics Mission Systems,Contractor,Public SIGINT engineering and ground-based offerings.,S21,Separate business unit from General Dynamics Land Systems.
+gdl,General Dynamics Land Systems,Contractor,Named in a public counter-UAS partnership announcement.,S32,No verified connection to NSA search systems.
+kodiak,Kodiak AI,Contractor,Named in a public counter-UAS partnership announcement.,S32,Not evidence of orbital weapons.
+booz,Booz Allen Hamilton,Contractor,Public intelligence modernization and analysis support; 2013 reporting identifies Snowden as a former contractor.,S22;S07,Employment association does not show ownership of XKEYSCORE.
+aero,The Aerospace Corporation,Research,Federally funded research and development center for space systems.,S23,"Technical evaluator, not automatically a weapon operator."
+neo,Neo4j,Software,Property graph database; documented use cases include engineering data and maintenance.,S24;S25;S26;S30,No source reviewed establishes XKEYSCORE uses Neo4j.
+graphaware,GraphAware,Software,Intelligence analysis software supplier; Neo4j announced an acquisition agreement in June 2026.,S27,Announcement not evidence of specific agency deployment.
+nasa,NASA,Agency,Civil space agency; vendor-described mission knowledge graph use case.,S26,Civil space information management is not SIGINT.
+army,U.S. Army,Agency,Military service with vendor-described graph maintenance use case.,S25,Maintenance database is not a targeting system.
+icij,ICIJ,Research,Journalistic document investigation use of Neo4j described by vendor.,S31,"Independent journalism, not intelligence agency operations."
